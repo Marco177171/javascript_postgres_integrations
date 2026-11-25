@@ -1,83 +1,45 @@
 export const DataTypes = {
-	"integer" : "...",
-	"arbitraty_precision": "...",
-	"float" : "...",
-	"serial" : "...",
-	"monetary" : "...",
-	"character" : "...",
-	"binary_data" : "...",
-	// bytea Hex Format
-	// bytea Escape Format
-	"date_time" : "...",
-	"date_time" : "...",
-	"date_time" : "...",
-	// Time Zones
-	// Interval Input
-	// Interval Output
-	// Boolean Type
-	// Enumerated Types
-	// Declaration of Enumerated Types
-	// Ordering
-	// Type Safety
-	// Implementation Details
-	// Geoometric Types
-	// Points
-	// Lines
-	// Line Segments
-	// Boxes
-	// Paths
-	// Polygons
-	// Circles
-	// Network Address Types
-	// inet
-	// cidr
-	// inet vscidr
-	// macaddr
-	// macaddr8
-	// Bit String Types
-	// Text Search Types
-	// tsvector
-	// tsquery
-	// UUID Type
-	// XML Type
-	// Creating XML Values
-	// Encoding Handling
-	// Accessing XML Values
-	// JSON Types
-	// JSON Input and Output Syntax
-	// Designing JSON Documents
-	// jsonb Containment and Existence
-	// jsonb Indexing
-	// jsonb Subscripting
-	// Transforms
-	// jsonpath Type
-	// Arrays
-	// Declaration of Array Types
-	// Array Value Input
-	// Accessing Arrays
-	// Modifying Arrays
-	// Searching in Arrays
-	// Array Input and Output Syntax
-	// Composite Types
-	// Declaration of Composite Types
-	// Constructing Composite Values
-	// Accessing Composite Types
-	// Modifying Composite Types
-	// Using Composite Types in Queries
-	// Composite Type Input and Output Syntax
-	// Range Types
-	// Built-in Range and Multirange Types
-	// Examples
-	// Inclusive and Exclusive Bounds
-	// Infinite (Unbounded) Ranges
-	// Range Input/Output
-	// Constructing Ranges and Multiranges
-	// Discrete Range Types
-	// fining New Range Types
-	// Indexing
-	// Constraints on Ranges
-	// main Types
-	// Object Identifier Types
-	// pg_lsn Type
-	// Pseudo-Types
+	bigint:					"int8 - signed eight-byte integer",
+	bigserial:				"serial8 - autoincrementing eight-byte integer",
+	bit_l:					"fixed-length bit string",
+	bit_varying_l:			"varbit [ (n) ] - variable-length bit string",
+	boolean:				"bool - logical Boolean (true/false)",
+	box:					"rectangular box on a plane",
+	bytea:					"binary data (“byte array”)",
+	character_l:			"char [ (n) ] fixed-length character string",
+	character_varying_l:	"varchar [ (n) ] variable-length character string",
+	cidr: 					"IPv4 or IPv6 network address",
+	circle:					"circle on a plane",
+	date:					"calendar date (year, month, day)",
+	double_precision:		"float, float8 - double precision floating-point number (8 bytes)",
+	inet:					"IPv4 or IPv6 host address",
+	integer:				"int, int4	signed four-byte integer",
+	interval:				"[ fields ] [ (p) ] - time span",
+	json:					"textual JSON data",
+	jsonb:					"binary JSON data, decomposed",
+	line:					"infinite line on a plane",
+	lseg:					"line segment on a plane",
+	macaddr:				"MAC (Media Access Control) address",
+	macaddr8:				"MAC (Media Access Control) address (EUI-64 format)",
+	money:					"currency amount",
+	numeric:				"[ (p, s) ]	decimal [ (p, s) ] exact numeric of selectable precision",
+	path:					"geometric path on a plane",
+	pg_lsn:					"PostgreSQL Log Sequence Number",
+	pg_snapshot:			"user-level transaction ID snapshot",
+	point:					"geometric point on a plane",
+	polygon:				"closed geometric path on a plane",
+	real:					"float4 single precision floating-point number (4 bytes)",
+	smallint:				"int2 signed two-byte integer",
+	smallserial:			"serial2 autoincrementing two-byte integer",
+	serial:					"serial4	autoincrementing four-byte integer",
+	text:					"variable-length character string",
+	time:					"time of day (no time zone)",
+	timetz:					"time of day, including time zone",
+	timestamp:				"date and time (no time zone conversion)",
+	timestamptz:			"date and time, including time zone conversion",
+	tsquery:				"text search query",
+	tsvector:				"text search document",
+	txid_snapshot:			"user-level transaction ID snapshot (deprecated; see pg_snapshot)",
+	uuid:					"universally unique identifier",
+	xml:					"XML data",
 }
