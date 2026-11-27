@@ -21,7 +21,7 @@
 		const result = await fetch("/api?table=users", {
 			method: "DELETE",
 			// headers: {
-			// 	"Authorization": `Bearer ${localStorage.getItem("token")}`
+			// 	"Authorization": `${localStorage.getItem("token")}`
 			// }
 			body: JSON.stringify({
 				"name": "Marco"

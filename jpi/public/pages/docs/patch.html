@@ -21,7 +21,7 @@
 		const result = await fetch("/api?table=cars&brand=Mercedes&model=Vito", {
 			method: "PATCH",
 			// headers: {
-			// 	"Authorization": `Bearer ${localStorage.getItem("token")}`
+			// 	"Authorization": `${localStorage.getItem("token")}`
 			// },
 			body: JSON.stringify({
 				"model": "Vito V220" // This is the update

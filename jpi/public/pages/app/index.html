@@ -10,10 +10,10 @@
 </form>
 
 <form onsubmit="
-	RemoveToken();
+	Logout();
 	return false;
 ">
-	<button class="success" type="submit">Remove token</button>
+	<button class="success" type="submit">Logout</button>
 	<p class="row" id="token_result">Token removal results here...</p>
 </form>
 
@@ -53,10 +53,11 @@ async function TestProtected() {
 	}
 }
 
-async function RemoveToken() {
+async function Logout() {
 	try {
 		localStorage.removeItem("token");
 		document.getElementById("token_result").innerText = "Token removed";
+		location.href = "/login"
 	} catch (error) {
 		document.getElementById("token_result").innerText = `Could not erase the token. Error: ${error.message}`;
 	}

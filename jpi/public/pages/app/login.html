@@ -1,11 +1,12 @@
 <div class="centralMedium card">
 	<p>JPI Login</p>
+	<span id="help_text">Insert your informations to log in</span>
 	<form onsubmit="
 		Login();
 		return false;
 	">
-		<input type="text" name="email" id="email" placeholder="Email">
-		<input type="password" name="password" id="password" placeholder="Password">
+		<input required type="text" name="email" id="email" placeholder="Email">
+		<input required type="password" name="password" id="password" placeholder="Password">
 		<button class="success" type="submit">Login</button>
 	</form>
 </div>
@@ -20,12 +21,17 @@ async function Login() {
 				"password": document.getElementById("password").value,
 			})
 		});
+		console.log(auth);
+		if (auth.ok === false) {
+			document.getElementById("help_text").innerHTML = "Someting went wrong. Retry";
+			return ;
+		}
 		const auth_json = await auth.json();
 		console.log(auth_json);
 		localStorage.setItem("token", auth_json.access_token);
 		location.href = "/";
 	} catch (error) {
-		document.getElementById("help_text").innerText = error.error;
+		document.getElementById("help_text").innerHTML = error.error;
 	}
 }
 </script>

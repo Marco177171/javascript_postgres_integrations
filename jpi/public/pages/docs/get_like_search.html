@@ -19,7 +19,7 @@
 		const users = await fetch("/api/like_search?table=users&name=Mar", {
 			method: "GET",
 			// headers: {
-			// 	"Authorization": `Bearer ${localStorage.getItem("token")}`
+			// 	"Authorization": `${localStorage.getItem("token")}`
 			// }
 		});
 		const users_json = await users.json();
